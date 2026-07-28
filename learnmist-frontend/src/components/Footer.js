@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className='footer'>
       <p className='footer-text'>
-        © {new Date().getFullYear()} learnmist.com | All rights reserved. |{' '}
+        © {new Date().getFullYear()} leargonnmist.com | All rights reserved. |{' '}
         <Link href="/aboutus">
           <span className='footer-link'>About Us |</span>
         </Link>
