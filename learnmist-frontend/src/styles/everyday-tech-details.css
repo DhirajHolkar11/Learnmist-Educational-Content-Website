@@ -1,0 +1,54 @@
+.technology-layout{
+    display:grid;
+    grid-template-columns:220px minmax(0,900px) 220px;
+    justify-content:center;
+    min-height:100vh;
+}
+
+.technology-left-ad{
+    border-right:1px solid #e5e5e5;
+    min-height:100%;
+}
+
+.technology-right-ad{
+    border-left:1px solid #e5e5e5;
+    min-height:100%;
+}
+
+.technology-content{
+    padding:40px;
+    box-sizing:border-box;
+}
+
+.technology-title{
+    font-size:3rem;
+    margin-bottom:30px;
+    line-height:1.2;
+}
+
+.technology-not-found{
+    padding:80px;
+    text-align:center;
+    font-size:24px;
+}
+
+@media (max-width:1200px){
+
+    .technology-layout{
+        grid-template-columns:1fr;
+    }
+
+    .technology-left-ad,
+    .technology-right-ad{
+        display:none;
+    }
+
+    .technology-content{
+        padding:25px;
+    }
+
+    .technology-title{
+        font-size:2.2rem;
+    }
+
+}

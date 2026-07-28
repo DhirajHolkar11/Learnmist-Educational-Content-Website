@@ -1,0 +1,204 @@
+.content-area {
+  padding: 40px;
+  min-height: 100%;
+  box-sizing: border-box;
+
+}
+
+.content-area p {
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.lesson-title{
+  font-size: 3.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* nami, luffy, zoro, robin*/
+
+/* ============================= */
+/* BASE TYPOGRAPHY             */
+/* ============================= */
+
+.content {
+  line-height: 1.7;
+  font-size: 16px;
+  /* color: #eaeaea; */
+}
+
+/* ============================= */
+/* HEADINGS                    */
+/* ============================= */
+
+
+.content h1 {
+  font-size: 36px;
+}
+
+.content h2 {
+  font-size: 28px;
+  margin-top: 10px;
+  /* margin-bottom: 5px; */
+}
+
+.content h3 {
+  font-size: 24px;
+  margin-top: 10px;
+  /* margin-bottom: 5px; */
+}
+
+.content h4 {
+  font-size: 20px;
+  margin-top: 10px;
+  /* margin-bottom: 5px; */
+}
+
+.content h5{
+  font-size: 18px;
+  margin-top: 10px;
+  /* margin-bottom: 5px; */
+}
+.content h6{
+  font-size: 16px;
+  margin-top: 10px;
+  /* margin-bottom: 5px; */
+}
+
+
+/* ============================= */
+/* TEXT & PARAGRAPHS          */
+/* ============================= */
+
+.content p {
+  max-width: 800px;
+}
+
+/* ============================= */
+/* LISTS                       */
+/* ============================= */
+
+.content ul,
+.content ol {
+  margin: 15px 0 15px 30px;
+}
+
+.content li {
+  margin-bottom: 8px;
+}
+
+/* ============================= */
+/* LINKS                       */
+/* ============================= */
+
+/* .content a { */
+  /* color: #00bfff; */
+  /* text-decoration: none; */
+/* } */
+
+.content a:hover {
+  text-decoration: underline;
+}
+
+/* ============================= */
+/* BLOCKQUOTES               */
+/* ============================= */
+
+.content blockquote {
+  border-left: 4px solid #00bfff;
+  padding-left: 15px;
+  color: #ccc;
+  margin: 20px 0;
+  font-style: italic;
+}
+
+/* ============================= */
+/* INLINE CODE               */
+/* ============================= */
+
+.content code {
+  background: #111;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.95em;
+  color: #00ff99;
+}
+
+/* ============================= */
+/* CODE BLOCKS               */
+/* ============================= */
+
+.code-block {
+  background: #111;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.code-block code {
+  background: none;
+  padding: 0;
+  font-size: 15px;
+}
+
+/* ============================= */
+/* IMAGES                    */
+/* ============================= */
+.lesson-image-container{
+  margin: 25px 0;
+  text-align: center;
+}
+
+
+.lesson-image {
+  display: block;
+  margin: 25px auto;
+
+  width: 400px;
+  height: 400px;
+
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.lesson-image-source{
+  margin-top: 8px;
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+}
+
+/* ============================= */
+/* TABLES (OPTIONAL PRO)    */
+/* ============================= */
+
+.content-area table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+.content-area th,
+.content-area td {
+  border: 1px solid #222;
+  padding: 10px;
+}
+
+.content-area th {
+  background: #111;
+}
