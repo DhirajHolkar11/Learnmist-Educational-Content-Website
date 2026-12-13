@@ -4,6 +4,12 @@ export default {
   type: "document",
   fields: [
     {
+      name: "titleForList",
+      title: "title for list",
+      type: "string",
+      validation: Rule => Rule.required()
+    },
+    {
       name: "title",
       title: "Subject Title",
       type: "string",
@@ -31,6 +37,12 @@ export default {
       name: "description",
       title: "Description",
       type: "text"
+    },
+  ],
+    preview: {
+    select: {
+      title: 'titleForList',
+      // subtitle: 'title',     
     }
-  ]
+  }
 }
