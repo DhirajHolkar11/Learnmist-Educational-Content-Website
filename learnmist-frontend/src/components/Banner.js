@@ -16,9 +16,9 @@ export default async function Banner() {
 
             <div className="hero-content">
 
-              <span className="hero-tag">Explore and learn Cloud Computing with Amazon Web Services</span>
+              <span className="hero-tag">Explore and learn Computer Science and Technology</span>
               <h1 className="hero-heading">Learn. Grow. Achieve.</h1>
-              <p className="hero-sub">Choose a topic and start your cloud learning journey today.</p>
+              <p className="hero-sub">Choose a topic and start your learning journey today.</p>
 
             </div>
             
